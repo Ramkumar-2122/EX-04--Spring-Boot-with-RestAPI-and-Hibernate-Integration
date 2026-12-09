@@ -1,6 +1,6 @@
 # Exp 04 Spring-Boot-with-REST-API-and-Hibernate-Integration
-# NAME : BALAJI J
-# REG NO : 212224040042
+# NAME : Ramkumar S
+# REG NO : 212223220085
 ## AIM:
 To develop a Spring Boot application to store and retrieve data from a Movies database using Object Relational Mapping (ORM) with Hibernate and expose it via REST APIs.
 
